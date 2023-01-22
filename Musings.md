@@ -14,3 +14,6 @@ Seems not maintained.
 - https://rust-cli.github.io/book/tutorial/index.html
 
 Very recent changes.
+
+vscode (codespaces) keyboard shortcuts:
+- CTRL+J : toggle open+focus from editor to terminal
